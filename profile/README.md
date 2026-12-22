@@ -23,7 +23,7 @@ projeto de acessibilidade: funciona em Mint, Arch e outras distribuições, sem 
 ## Quem faz
 
 Criado por **[Vitória Maria](https://github.com/vitoriamariadb)**, a autora inicial, e feito hoje por quatro pessoas:
-Vitória Maria, [André Farias](https://github.com/AndreBFarias), João V. Farias e [Haktakai](https://github.com/Haktakai).
+Vitória Maria, [André Farias](https://github.com/AndreBFarias), João V. Farias e [Johnathan](https://github.com/Haktakai).
 Licença GPL-3.0. Toda ajuda é bem-vinda: o
 [guia de contribuição](https://github.com/Hefesto-Team/hefesto-dualsense4unix/blob/dev/.github/CONTRIBUTING.md) diz por
 onde começar.
